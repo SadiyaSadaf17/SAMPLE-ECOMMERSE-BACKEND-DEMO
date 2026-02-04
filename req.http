@@ -1,0 +1,36 @@
+POST http://localhost:3000/product-api/products 
+Content-Type: application/json
+
+{
+    "productName":"mouse",
+    "productPrice":20000,
+    "productBrand":"Dell"
+}
+
+
+### get all products
+GET http://localhost:3000/product-api/products  
+
+###
+PUT http://localhost:3000/user-api/user-cart/user-id/698192021af48ab582fd8c7f/product-id/6980cbf2f159e416221ddfc6
+
+
+
+### create user 
+POST http://localhost:3000/user-api/users 
+Content-Type: application/json
+
+{
+    "name":"sadiya",
+    "email":"sadiya@example.com",
+    "password":"sadiya123",
+    "cart":[]
+}   
+
+
+### get all users
+GET http://localhost:3000/user-api/users        
+
+### get user by id 
+GET http://localhost:3000/user-api/users/698184b689c755e87245c185
+
